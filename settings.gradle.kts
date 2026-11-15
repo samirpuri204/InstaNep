@@ -1,4 +1,4 @@
-rootProject.name = "feurstagram-patches"
+rootProject.name = "instanep-patches"
 
 pluginManagement {
     repositories {

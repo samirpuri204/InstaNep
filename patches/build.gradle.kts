@@ -1,13 +1,15 @@
-group = "com.feurstagram"
+group = "com.instanep"
 
 patches {
     about {
-        name = "Feurstagram Patches"
-        description = "Distraction-free Instagram: blocks the feed, stories, explore, reels, ads and suggestions, with a runtime toggle and an optional permanent lock."
-        source = "git@github.com:jeanherail/Feurstagram.git"
-        author = "Jean Herail"
+        name = "InstaNep Patches"
+        description = "Distraction-free Instagram: blocks the feed, stories, explore, reels, ads and suggestions, with a runtime toggle and an optional permanent lock. InstaNep is developed by Samir Puri."
+        // Upstream project this fork is derived from. Replace with the InstaNep
+        // fork's own repository URL once it is published.
+        source = "https://github.com/jean-voila/FeurStagram"
+        author = "Samir Puri"
         contact = "na"
-        website = "na"
+        website = "https://samirpuri.com.np"
         license = "GPLv3"
     }
 }

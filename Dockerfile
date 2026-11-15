@@ -1,15 +1,15 @@
-# FeurStagram build environment: JDK 21 + Android SDK, nothing else.
+# InstaNep build environment: JDK 21 + Android SDK, nothing else.
 #
 # Usage:
 #   1. Put the stock Instagram APK/BUNDLE next to build.sh (e.g. instagram.apkm)
 #   2. Drop the Morphe CLI jar into tools/ (build.sh requires it)
-#   3. docker build --platform linux/amd64 -t feurstagram-build .
+#   3. docker build --platform linux/amd64 -t instanep-build .
 #   4. docker run --rm --platform linux/amd64 \
-#        -v "$PWD:/work" -v feur-gradle:/root/.gradle \
+#        -v "$PWD:/work" -v instanep-gradle:/root/.gradle \
 #        -e GITHUB_TOKEN=<classic PAT with read:packages> -e GITHUB_ACTOR=<you> \
-#        feurstagram-build ./build.sh instagram.apkm --clone
+#        instanep-build ./build.sh instagram.apkm --clone
 #
-# The result lands at ./feurstagram.apk.
+# The result lands at ./instanep.apk.
 # Android's Linux SDK tools are x86-64 binaries. On Apple Silicon, enable
 # amd64 emulation in the container runtime and keep the platform flags above.
 #

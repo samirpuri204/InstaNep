@@ -1,12 +1,16 @@
 <div align="center">
-  <img src="docs/app_icon.png" alt="Feurstagram logo" width="128" height="128">
-  <h1>Feurstagram</h1>
+  <img src="docs/app_icon.png" alt="InstaNep logo" width="128" height="128">
+  <h1>InstaNep</h1>
   <p><strong>Instagram without Reels, feed, Explore or ads.</strong></p>
   <p>
-    Feurstagram is <a href="https://jean-voila.github.io/FeurStagram/instagram-without-reels/">Instagram without Reels</a>:
+    InstaNep is <a href="https://jean-voila.github.io/FeurStagram/instagram-without-reels/">Instagram without Reels</a>:
     an open-source patch for the official Android app that removes the feed,
     Reels, Explore and ads, while keeping DMs, stories, search,
     notifications and profiles.
+  </p>
+  <p>
+    Developed by <strong>Samir Puri</strong> ·
+    <a href="https://samirpuri.com.np">samirpuri.com.np</a>
   </p>
 </div>
 
@@ -488,11 +492,20 @@ This is a personal project I'm sharing with the community. Contributions are wel
 - 📋 **Copy it** - Use the code however you want
 - ✨ **Enhance it** - Build something even better
 
+## Credits
+
+- **InstaNep** — developed by [Samir Puri](https://samirpuri.com.np).
+- **FeurStagram** — the upstream project this fork is based on:
+  [github.com/jean-voila/FeurStagram](https://github.com/jean-voila/FeurStagram).
+  All of the original patch work is theirs.
+- **Morphe** — the patcher and Gradle tooling used to build and apply the patches.
+- **Piko** — some Instagram patch approaches are adapted from it.
+
 ## License
 
 This project is released under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
 
 Built with the [Morphe](https://morphe.software) patcher and adapts Instagram
 patch ideas from [Piko](https://github.com/crimera/piko), both GPLv3. See
-[NOTICE](NOTICE) for attribution. Feurstagram is an independent project, not
+[NOTICE](NOTICE) for attribution. InstaNep is an independent project, not
 affiliated with or endorsed by Morphe or Piko.
