@@ -29,3 +29,23 @@ local.properties
 # Python test caches
 __pycache__/
 *.py[cod]
+
+# ---- Video project (InstaNep promo) ----
+video/remotion/node_modules/
+video/remotion/package-lock.json
+video/assets/rec/
+video/preview/
+video/__pycache__/
+video/out/*_raw.mp4
+video/out/instanep_promo_*.mp4
+video/out/*.wav
+video/out/preview_sheet*.png
+video/src/tl_*.png
+video/src/sheet.png
+video/src/f*.png
+video/src/crop_test.png
+video/src/feed_pick.png
+video/.eleven_key
+video/eleven.key
+*.key
+video/vo

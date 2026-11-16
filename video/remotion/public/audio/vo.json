@@ -1,0 +1,51 @@
+[
+  {
+    "id": "v1",
+    "ne": "यो हो इन्स्टानेप — समीर पुरीले बनाएको निजी इन्स्टाग्राम।",
+    "en": "This is InstaNep — a private Instagram, built by Samir Puri.",
+    "file": "audio/v1.mp3",
+    "seconds": 4.72
+  },
+  {
+    "id": "v2",
+    "ne": "यो असली इन्स्टाग्राम एप हो। यसले सिधै इन्स्टाग्रामको सर्भरसँग जोडिन्छ।",
+    "en": "It is the real Instagram app — talking straight to Instagram's servers.",
+    "file": "audio/v2.mp3",
+    "seconds": 5.52
+  },
+  {
+    "id": "v3",
+    "ne": "फिड, रिल्स, स्टोरी, म्यासेज, भिडियो कल — सबै फिचर पहिले जस्तै चल्छ।",
+    "en": "Feed, Reels, Stories, DMs, video calls — every feature works as before.",
+    "file": "audio/v3.mp3",
+    "seconds": 6.8
+  },
+  {
+    "id": "v4",
+    "ne": "एउटै परिवर्तन — विज्ञापन पूर्ण रूपमा बन्द।",
+    "en": "One change only — ads, completely blocked.",
+    "file": "audio/v4.mp3",
+    "seconds": 4.08
+  },
+  {
+    "id": "v5",
+    "ne": "छिटो, हल्का र सफा — कुनै स्पोन्सर पोस्टले तपाईंलाई रोक्दैन।",
+    "en": "Fast, light, clean — no sponsored post ever interrupts you.",
+    "file": "audio/v5.mp3",
+    "seconds": 5.52
+  },
+  {
+    "id": "v6",
+    "ne": "नाम, आइकन र रङ — तपाईंको इच्छा अनुसार मिलाउन सकिन्छ।",
+    "en": "Name, icon and colour — customised to whatever you want.",
+    "file": "audio/v6.mp3",
+    "seconds": 4.96
+  },
+  {
+    "id": "v7",
+    "ne": "इन्स्टानेप। तपाईंको इन्स्टाग्राम, तपाईंको नियम।",
+    "en": "InstaNep. Your Instagram, your rules.",
+    "file": "audio/v7.mp3",
+    "seconds": 3.84
+  }
+]

@@ -94,6 +94,8 @@ public final class Settings {
     private static final String DEVELOPER_NAME = "Samir Puri";
     /** Opened by tapping the credit. */
     private static final String DEVELOPER_WEBSITE = "https://samirpuri.com.np";
+    /** How the site reads in the header line, where the scheme would just add noise. */
+    private static final String DEVELOPER_SITE_LABEL = "samirpuri.com.np";
     /** The open-source project InstaNep is derived from. */
     private static final String UPSTREAM_URL = "https://github.com/jean-voila/FeurStagram";
     /** Read out by TalkBack for the credit, which is a link, not a label. */
@@ -495,10 +497,14 @@ public final class Settings {
             dialog.onBack = null;
             back.setVisibility(View.GONE);
             title.setText("InstaNep");
-            subtitle.setText(hardcore
+            // The credit goes in the header too, not only at the end of the
+            // scroller: the first screen of settings is what everyone sees, and
+            // asking them to scroll to the bottom to find it was too easy to miss.
+            subtitle.setText((hardcore
                     ? "Permanent lock is on. You can tighten blocks but not loosen them. "
                             + "Reinstall to fully unlock."
-                    : "Choose what to hide. Tap Done to clear the cache and restart.");
+                    : "Choose what to hide. Tap Done to clear the cache and restart.")
+                    + "\nDeveloped by " + DEVELOPER_NAME + " · " + DEVELOPER_SITE_LABEL);
             swap(animate, -1, () -> buildOverview(context, column, this));
         }
 

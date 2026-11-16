@@ -44,7 +44,7 @@ val debugBridgePatch = bytecodePatch(
     name = "Debug bridge",
     description = "Development only: exposes the InstaNep settings over ADB broadcasts so " +
         "they can be driven from a shell instead of the on-screen panel.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(COMPATIBILITY_INSTAGRAM)
 

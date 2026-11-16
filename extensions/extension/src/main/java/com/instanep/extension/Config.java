@@ -132,9 +132,9 @@ public final class Config {
         return getBlocked("limit_following_feed", false);
     }
 
-    public static boolean isFeedBlocked()      { return getBlocked("block_feed", true); }
-    public static boolean isExploreBlocked()   { return getBlocked("block_explore", true); }
-    public static boolean isReelsBlocked()     { return getBlocked("block_reels", true); }
+    public static boolean isFeedBlocked()      { return getBlocked("block_feed", false); }
+    public static boolean isExploreBlocked()   { return getBlocked("block_explore", false); }
+    public static boolean isReelsBlocked()     { return getBlocked("block_reels", false); }
     /**
      * Whether the "Friends" tab and its avatar facepile are hidden from the Reels
      * viewer's header. On by default: Instagram gates that entry point behind a
@@ -142,11 +142,11 @@ public final class Config {
      * reachable from an internal developer menu, so the only way out is to drop
      * it from the view tree — issue #94.
      */
-    public static boolean isFriendsLaneBlocked() { return getBlocked("block_friends_lane", true); }
+    public static boolean isFriendsLaneBlocked() { return getBlocked("block_friends_lane", false); }
     public static boolean isStoriesBlocked()   { return getBlocked("block_stories", false); }
-    public static boolean isInstantsBlocked()  { return getBlocked("block_instants", true); }
-    public static boolean isNotesBlocked()     { return getBlocked("block_notes", true); }
-    public static boolean isSuggestedBlocked() { return getBlocked("block_suggested", true); }
+    public static boolean isInstantsBlocked()  { return getBlocked("block_instants", false); }
+    public static boolean isNotesBlocked()     { return getBlocked("block_notes", false); }
+    public static boolean isSuggestedBlocked() { return getBlocked("block_suggested", false); }
     public static boolean isAdsBlocked()       { return getBlocked("block_ads", true); }
 
     /**
@@ -164,7 +164,7 @@ public final class Config {
      * see {@link Toasts}. Deliberately not a {@code block_*} key: it is not a
      * content surface, so the permanent lock must not freeze it.
      */
-    public static boolean arePopupsHidden() { return getBlocked("hide_toasts", true); }
+    public static boolean arePopupsHidden() { return getBlocked("hide_toasts", false); }
 
     /**
      * Bottom-navigation icon visibility, stored per tab as {@code nav_show_<tab>}

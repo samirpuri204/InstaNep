@@ -61,14 +61,15 @@ public final class Block {
      */
     private static final String INVALID_FEED_TYPE = "instanep_blocked";
 
-    /** Ad-delivery surfaces injected into feed, stories, profile, DMs, explore, commerce. */
+    /**
+     * Ad-delivery surfaces that are safe to redact. The /feed/* ad-ranking
+     * endpoints are deliberately absent: the Reels "For You" page composes its
+     * feed through them, and emptying those responses leaves the page blank.
+     */
     private static final String[] ADS = {
             "/api/v1/ads/",
-            "/feed/async_ads_ranking/",
-            "/feed/contextual_multi_ads/",
-            "/feed/shop_everything_feed_of_ads",
-            "/feed/user_interests_contextual_feed_of_ads/",
-            "/clips/ads_discover_sync_flow/",
+            // Not filtered: this endpoint also carries the Reels discovery
+            // feed, and emptying it breaks the Reels tab.
             "/discover/chaining_experience_contextual_ads/",
             "/discover/chaining_experience_notification_ads/",
             "/direct_v2/ads_for_ctd_ads_thread_view/",

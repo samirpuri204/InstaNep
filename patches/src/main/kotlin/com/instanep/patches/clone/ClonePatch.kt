@@ -25,7 +25,7 @@ val clonePatch = resourcePatch(
     name = "Clone",
     description = "Renames the package and app label so the patched build installs " +
         "alongside a stock Instagram instead of replacing it.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(COMPATIBILITY_INSTAGRAM)
 
